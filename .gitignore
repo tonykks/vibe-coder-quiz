@@ -1,0 +1,10 @@
+# Sensitive & Internal Folders
+sources/
+internal-notes/
+docs/
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+build/
